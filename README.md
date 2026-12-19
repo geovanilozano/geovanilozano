@@ -33,16 +33,16 @@ que lo cuantifica y la pantalla donde se ve.
 
 <!-- ACTIVIDAD:INICIO -->
 ```
-Contribuciones en 12 meses      8.513
-Días con actividad          210 / 370
-Media por día activo             40,5
-Racha actual                   6 días
+Contribuciones en 12 meses      8.728
+Días con actividad          212 / 371
+Media por día activo             41,2
+Racha actual                   8 días
 Racha más larga               17 días
 Día más productivo              lunes
 
 ▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▃▂▂▃▂▃▂▃▃▃▃▂▂▅█
 ```
-<sub>Últimas 30 semanas, una barra por semana · se actualiza solo · 2026-12-18</sub>
+<sub>Últimas 30 semanas, una barra por semana · se actualiza solo · 2026-12-19</sub>
 <!-- ACTIVIDAD:FIN -->
 
 ## Documentación técnica
